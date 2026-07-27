@@ -1,0 +1,5 @@
+.venv/
+
+# Upstream clone, kept locally for reference (see OPTMEM.md).
+# git clone https://github.com/VictorTaelin/OptMem.git OptMem
+OptMem/
