@@ -1,0 +1,29 @@
+[package]
+name = "platform-macos"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[lib]
+name = "platform_macos"
+path = "src/lib.rs"
+
+[[bin]]
+name = "live-editing-imk"
+path = "src/main.rs"
+
+[dependencies]
+corrector-core = { path = "../corrector-core" }
+unicode-segmentation = "1.12.0"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = "0.6.4"
+objc2-app-kit = { version = "0.3.2", default-features = false, features = ["NSApplication", "NSResponder"] }
+objc2-foundation = { version = "0.3.2", default-features = false, features = ["NSAttributedString", "NSBundle", "NSObjCRuntime", "NSObject", "NSOrthography", "NSRange", "NSString"] }
+objc2-input-method-kit = { version = "0.3.2", default-features = false, features = ["IMKInputController", "IMKServer"] }
+
+[lints.clippy]
+all = "warn"
+pedantic = "warn"
