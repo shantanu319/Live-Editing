@@ -1,0 +1,9 @@
+/target
+/crates/platform-macos/dist
+/.idea
+/.vscode
+/.DS_Store
+.env
+.env.*
+*.swp
+*.tmp

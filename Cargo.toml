@@ -1,0 +1,25 @@
+[workspace]
+members = [
+    "crates/corrector-core",
+    "crates/live-editing-cli",
+    "crates/platform-macos",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+repository = "https://github.com/shantanu319/Live-Editing"
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+all = "warn"
+pedantic = "warn"
+
+[profile.release]
+lto = "thin"
+strip = true

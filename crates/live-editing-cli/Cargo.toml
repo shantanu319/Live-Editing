@@ -1,0 +1,19 @@
+[package]
+name = "live-editing-cli"
+description = "Offline autocorrect CLI and evaluation harness"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[[bin]]
+name = "live-editing"
+path = "src/main.rs"
+
+[dependencies]
+clap = { version = "4.5", features = ["derive"] }
+corrector-core = { path = "../corrector-core" }
+
+[lints]
+workspace = true
